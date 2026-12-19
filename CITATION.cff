@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the AnchorSlot paper and nnU-Net."
+title: "AnchorSlot: Role-Structured Supervision for Pan-Organelle Segmentation in Volume EM"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Peng
+    affiliation: Boston College
+  - family-names: Yang
+    given-names: Jiancheng
+    affiliation: Harvard University
+  - family-names: Wei
+    given-names: Donglai
+    affiliation: Boston College
+version: 1.0.0
+date-released: 2026-11-26
+license: Apache-2.0
+repository-code: "https://github.com/pliu-ai/AnchorSlot"
+keywords:
+  - connectomics
+  - volume electron microscopy
+  - pan-organelle segmentation
+  - CellMap
+  - nnU-Net
+  - role-structured supervision
+  - anchor slots
+references:
+  - type: article
+    authors:
+      - family-names: Isensee
+        given-names: Fabian
+      - family-names: Jaeger
+        given-names: Paul F.
+      - family-names: Kohl
+        given-names: Simon A. A.
+      - family-names: Petersen
+        given-names: Jens
+      - family-names: Maier-Hein
+        given-names: Klaus H.
+    title: "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation"
+    journal: Nature Methods
+    year: 2021
+    volume: 18
+    issue: 2
+    start: 203
+    end: 211
+    doi: 10.1038/s41592-020-01008-z
